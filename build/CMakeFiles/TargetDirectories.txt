@@ -1,0 +1,3 @@
+/home/firefly/demo_multhread_decode_infer_mulmodel/build/CMakeFiles/rebuild_cache.dir
+/home/firefly/demo_multhread_decode_infer_mulmodel/build/CMakeFiles/edit_cache.dir
+/home/firefly/demo_multhread_decode_infer_mulmodel/build/CMakeFiles/myDemo.dir
